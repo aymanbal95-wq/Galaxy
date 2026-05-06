@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://picsum.photos https://images.unsplash.com;">
+  <meta http-equiv="X-Content-Type-Options" content="nosniff">
+  
+  <title>الاستثمارات | Galaxy Oil Shale</title>
+  <meta name="description" content="فرص الاستثمار الواعدة مع شركة المجرة للصخر الزيتي والموارد الطبيعية.">
+  
+  <link rel="stylesheet" href="./assets/css/main.css">
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  
+  <style>
+    .page-header {
+      background: var(--color-primary-dark);
+      padding: var(--space-12) 0 var(--space-8);
+      color: white;
+      text-align: center;
+    }
+    .investment-section {
+      padding: var(--space-10) 0;
+    }
+    .invest-hero {
+      background: white;
+      border-radius: var(--radius-lg);
+      padding: var(--space-8);
+      box-shadow: var(--shadow-md);
+      margin-bottom: var(--space-8);
+      text-align: center;
+    }
+    .invest-hero h2 {
+      color: var(--color-primary);
+      margin-bottom: var(--space-4);
+      font-size: var(--text-3xl);
+    }
+    .invest-hero p {
+      font-size: var(--text-lg);
+      color: var(--color-gray-700);
+      max-width: 800px;
+      margin: 0 auto var(--space-6);
+      line-height: 1.8;
+    }
+    .stats-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: var(--space-6);
+      margin-top: var(--space-8);
+    }
+    .stat-box {
+      background: var(--color-gray-50);
+      padding: var(--space-6);
+      border-radius: var(--radius-md);
+      border-bottom: 4px solid var(--color-secondary);
+    }
+    .stat-box h4 {
+      font-size: var(--text-3xl);
+      color: var(--color-primary);
+      margin-bottom: var(--space-2);
+    }
+    .stat-box p {
+      color: var(--color-gray-800);
+      font-weight: bold;
+    }
+    .contact-cta {
+      text-align: center;
+      margin-top: var(--space-8);
+    }
+  </style>
+</head>
+<body>
+
+  <header id="header-container"></header>
+
+  <main id="main-content">
+    <div class="page-header animate-fade-in">
+      <div class="container">
+        <h1>الاستثمارات الشراكات</h1>
+        <p>آفاق واعدة في قطاع الطاقة والتعدين الأردني</p>
+      </div>
+    </div>
+
+    <section class="investment-section bg-light">
+      <div class="container">
+        
+        <div class="invest-hero animate-fade-in">
+          <h2>لماذا الاستثمار معنا؟</h2>
+          <p>
+            يمثل مشروع شركة المجرة للصخر الزيتي أحد أهم المشاريع الاستراتيجية التي تتمتع بجدوى اقتصادية قوية جداً. تهدف خطة الشركة للبدء بإنشاء وحدة إنتاجية أولية لإنتاج 5000 برميل من النفط يومياً كخطوة أولى، بتكلفة رأسمالية تقدر بحوالي 400 مليون دولار.
+          </p>
+          <p>
+            تضمن مذكرة التفاهم مع وزارة الطاقة الأردنية بيئة تشريعية داعمة، بالإضافة إلى إمكانية بيع الإنتاج بالكامل لشركة البترول الأردنية وفق الأسعار العالمية، مما يضمن تدفقاً نقدياً سريعاً وعائداً مجزياً للمستثمرين.
+          </p>
+
+          <div class="stats-container">
+            <div class="stat-box">
+              <h4>~20%</h4>
+              <p>معدل العائد الداخلي (IRR) المتوقع</p>
+            </div>
+            <div class="stat-box">
+              <h4>400</h4>
+              <p>مليون دولار للتطوير الأولي (5K برميل)</p>
+            </div>
+            <div class="stat-box">
+              <h4>40,000</h4>
+              <p>الإنتاج المستهدف النهائي (برميل/يوم)</p>
+            </div>
+          </div>
+          
+          <div class="contact-cta">
+            <a href="#contact" class="btn btn--primary btn--lg">تواصل مع إدارة الاستثمار</a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <div id="footer-container"></div>
+
+  <script type="module" src="./assets/js/main.js"></script>
+
+  <script>
+    (function() {
+      const isEn = (new URLSearchParams(window.location.search).get('lang') === 'en') || (localStorage.getItem('galaxy_lang') === 'en');
+      if (!isEn) return;
+      const h1 = document.querySelector('.page-header h1');
+      if (h1) h1.textContent = 'Investments & Partnerships';
+      const sub = document.querySelector('.page-header p');
+      if (sub) sub.textContent = 'Promising horizons in Jordan\'s energy and mining sector';
+      const h2 = document.querySelector('.invest-hero h2');
+      if (h2) h2.textContent = 'Why Invest With Us?';
+      const ps = document.querySelectorAll('.invest-hero > p');
+      if (ps[0]) ps[0].textContent = 'Galaxy Oil Shale project represents one of the most important strategic projects with very strong economic viability. The company plans to start building an initial production unit of 5,000 barrels per day as a first step, with an estimated capital cost of approximately $400 million.';
+      if (ps[1]) ps[1].textContent = 'The MoU with Jordan\'s Ministry of Energy ensures a supportive legislative environment, in addition to the possibility of selling all production to the Jordan Petroleum Refinery at international prices, ensuring rapid cash flow and rewarding returns for investors.';
+      const statPs = document.querySelectorAll('.stat-box p');
+      if (statPs[0]) statPs[0].textContent = 'Expected Internal Rate of Return (IRR)';
+      if (statPs[1]) statPs[1].textContent = 'Million USD for Initial Development (5K bbl)';
+      if (statPs[2]) statPs[2].textContent = 'Target Final Production (barrels/day)';
+      const cta = document.querySelector('.contact-cta a');
+      if (cta) cta.textContent = 'Contact Investment Management';
+    })();
+  </script>
+
+</body>
+</html>

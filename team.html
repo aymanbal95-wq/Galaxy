@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://picsum.photos https://images.unsplash.com;">
+  <meta http-equiv="X-Content-Type-Options" content="nosniff">
+  
+  <title>مجلس الإدارة والفريق | Galaxy Oil Shale</title>
+  <meta name="description" content="مجلس الإدارة والفريق التنفيذي لشركة المجرة للصخر الزيتي والموارد الطبيعية.">
+  
+  <link rel="stylesheet" href="./assets/css/main.css">
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  
+  <style>
+    .page-header {
+      background: var(--color-primary-dark);
+      padding: var(--space-12) 0 var(--space-8);
+      color: white;
+      text-align: center;
+    }
+    .team-section {
+      padding: var(--space-10) 0;
+    }
+    .team-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: var(--space-8);
+      margin-top: var(--space-8);
+    }
+    .member-card {
+      background: white;
+      padding: var(--space-8);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-md);
+      text-align: center;
+      border-top: 5px solid var(--color-secondary);
+      transition: transform var(--transition-normal), box-shadow var(--transition-normal);
+    }
+    .member-card:hover {
+      transform: translateY(-5px);
+      box-shadow: var(--shadow-lg);
+    }
+    .member-card h3 {
+      margin-bottom: var(--space-2);
+      color: var(--color-gray-900);
+      font-size: var(--text-xl);
+    }
+    .member-card p {
+      color: var(--color-primary);
+      font-weight: 600;
+      font-size: var(--text-md);
+    }
+    .intro-text {
+      max-width: 800px;
+      margin: 0 auto var(--space-10);
+      text-align: center;
+      font-size: 1.1rem;
+      color: var(--color-gray-700);
+    }
+  </style>
+</head>
+<body>
+
+  <header id="header-container"></header>
+
+  <main id="main-content">
+    <div class="page-header animate-fade-in">
+      <div class="container">
+        <h1>مجلس الإدارة والفريق</h1>
+        <p>شركة المجرة للصخر الزيتي والموارد الطبيعية</p>
+      </div>
+    </div>
+
+    <section class="team-section bg-light">
+      <div class="container">
+        <p class="intro-text animate-fade-in">
+          تضم شركة المجرة نخبة من الخبراء والمهندسين والإداريين الأردنيين المتخصصين في مجالات الطاقة والتعدين لتوجيه الشركة نحو النجاح والاستدامة.
+        </p>
+
+        <div class="team-grid">
+          <div class="member-card animate-fade-in" style="animation-delay: 0.1s;">
+            <h3>Louie Oumeish</h3>
+            <p>رئيس مجلس الإدارة</p>
+          </div>
+          <div class="member-card animate-fade-in" style="animation-delay: 0.2s;">
+            <h3>Sukumar Kuppusamy</h3>
+            <p>نائب رئيس مجلس الإدارة</p>
+          </div>
+          <div class="member-card animate-fade-in" style="animation-delay: 0.3s;">
+            <h3>Dr. Arian Hadadin</h3>
+            <p>عضو مجلس الإدارة</p>
+          </div>
+          <div class="member-card animate-fade-in" style="animation-delay: 0.4s;">
+            <h3>Mr. Raed Yaghnam</h3>
+            <p>عضو مجلس الإدارة</p>
+          </div>
+          <div class="member-card animate-fade-in" style="animation-delay: 0.5s;">
+            <h3>Eng. Munther Bsieso</h3>
+            <p>مدير عام</p>
+          </div>
+          <div class="member-card animate-fade-in" style="animation-delay: 0.6s;">
+            <h3>Eng. Khaled Al-Qaisi</h3>
+            <p>عضو مجلس الإدارة</p>
+          </div>
+          <div class="member-card animate-fade-in" style="animation-delay: 0.7s;">
+            <h3>Ms. Sara Al-Aqrabawi</h3>
+            <p>مساعدة تنفيذية</p>
+          </div>
+          <div class="member-card animate-fade-in" style="animation-delay: 0.8s;">
+            <h3>Mr. Ayman Bal'awi</h3>
+            <p>المالية</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="footer-container"></div>
+
+  <script type="module" src="./assets/js/main.js"></script>
+
+  <script>
+    (function() {
+      const isEn = (new URLSearchParams(window.location.search).get('lang') === 'en') || (localStorage.getItem('galaxy_lang') === 'en');
+      if (!isEn) return;
+
+      document.title = "Board of Directors & Team | Galaxy Oil Shale";
+      const h1 = document.querySelector('.page-header h1');
+      if (h1) h1.textContent = 'Board of Directors & Team';
+      const sub = document.querySelector('.page-header p');
+      if (sub) sub.textContent = 'Galaxy for Oil Shale and Natural Resources';
+      
+      const intro = document.querySelector('.intro-text');
+      if (intro) intro.textContent = 'Galaxy Oil Shale comprises an elite group of Jordanian experts, engineers, and administrators specialized in energy and mining fields to guide the company towards success and sustainability.';
+
+      const roles = document.querySelectorAll('.member-card p');
+      const enRoles = [
+        'Chairman', 
+        'Vice Chairman', 
+        'Board Member', 
+        'Board Member', 
+        'General Manager', 
+        'Board Member', 
+        'Executive Assistant', 
+        'Finance'
+      ];
+      roles.forEach((p, i) => { if (enRoles[i]) p.textContent = enRoles[i]; });
+    })();
+  </script>
+
+</body>
+</html>
