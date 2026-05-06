@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- ==============================================
+       [الأمان] Security Headers & Meta
+       ============================================== -->
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  
+  <!-- [الأمان] CSP - Content Security Policy الأساسي -->
+  <!-- في بيئة الإنتاج الفعلية، يتم إرسال CSP عبر HTTP Header للحماية الأفضل -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://picsum.photos https://images.unsplash.com; connect-src 'self' https://api.ammanchamber.org.jo;">
+  
+  <meta http-equiv="X-Content-Type-Options" content="nosniff">
+  
+  <!-- ==============================================
+       [SEO] Search Engine Optimization Meta Tags
+       ============================================== -->
+  <title>المجرة للصخر الزيتي والموارد الطبيعية | Galaxy Oil Shale</title>
+  <meta name="description" content="Galaxy for oil shale and Natural Resources is a Jordanian Company focusing on the constant innovation and enhancement of productivity, quality and profitability of oil shale business venture.">
+  <meta name="keywords" content="Galaxy Oil Shale, المجرة للصخر الزيتي, طاقة, الأردن, اللجون, Enefit, تعدين, استخراج الزيت">
+  <meta name="author" content="Galaxy Oil Shale">
+  <link rel="canonical" href="https://www.galaxy-oilshale.com">
+  
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.galaxy-oilshale.com">
+  <meta property="og:title" content="المجرة للصخر الزيتي والموارد الطبيعية | Galaxy Oil Shale">
+  <meta property="og:description" content="شركة وطنية أردنية تهدف لتحقيق الاكتفاء الذاتي من الطاقة.">
+  <meta property="og:image" content="/assets/images/og-image.jpg">
+  
+  <!-- ==============================================
+       Stylesheets (التصميم الذري المتدرج)
+       ============================================== -->
+  <link rel="stylesheet" href="./assets/css/main.css">
+  
+  <!-- ==============================================
+       [أداء] التحميل المسبق للخطوط
+       ============================================== -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  
+  <style>
+    /* شاشة تحميل مبدئية لكي لا تظهر الصفحة غير مكتملة أثناء تحميل الـ JS */
+    #initial-loader {
+      position: fixed; inset: 0; background: #ffffff;
+      z-index: 99999; display: flex; flex-direction: column;
+      align-items: center; justify-content: center; transition: opacity 0.5s ease;
+    }
+    .spinner {
+      width: 50px; height: 50px; border: 4px solid #f3f4f6;
+      border-top-color: #374151; border-radius: 50%; animation: spin 1s linear infinite;
+      margin-bottom: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- [أداء/تجربة] شاشة التحميل -->
+  <div id="initial-loader" aria-hidden="true">
+    <div class="spinner"></div>
+    <div style="color: #374151; font-family: 'Cairo', sans-serif; font-weight: bold; font-size: 1.2rem;">
+      المجرة للصخر الزيتي
+    </div>
+  </div>
+
+  <!-- [إمكانية الوصول] رابط تخطي للمحتوى الرئيسي -->
+  <a href="#main-content" class="visually-hidden" style="top:0;left:0;padding:10px;background:#fff;z-index:10000;position:absolute;">
+    تخطي إلى المحتوى الرئيسي
+  </a>
+
+  <!-- ==============================================
+       الترويسة (Header Organism)
+       ============================================== -->
+  <header id="header-container"></header>
+
+  <!-- ==============================================
+       المحتوى الرئيسي
+       ============================================== -->
+  <main id="main-content">
+    
+    <!-- قسم البطل والملاحة السريعة - Hero & Quick Access -->
+    <section class="hero" aria-labelledby="hero-title" style="min-height: 70vh; overflow: hidden; position: relative; perspective: 1000px;">
+      <div class="hero__bg drone-animation" aria-hidden="true" style="position: absolute; top: -10%; left: -10%; width: 120%; height: 120%; z-index: -1;">
+        <!-- باستخدام الصورة المرفقة وعمل تأثير درون 3D عليها بالـ CSS لأن تحويل صورة ثابتة لفيديو حقيقي يتطلب معالجة خارجية -->
+        <img src="./assets/images/hero.png" alt="محطة استخراج الصخر الزيتي" style="width: 100%; height: 100%; object-fit: cover;">
+      </div>
+      
+      <style>
+        .drone-animation {
+          animation: droneFly 15s ease-in-out infinite alternate;
+          transform-origin: center center;
+        }
+        @keyframes droneFly {
+          0% {
+            transform: scale3d(1.1, 1.1, 1) rotateX(2deg) rotateY(-2deg) translate3d(0, 0, 0);
+          }
+          50% {
+            transform: scale3d(1.15, 1.15, 1) rotateX(0deg) rotateY(0deg) translate3d(-2%, 2%, 0);
+          }
+          100% {
+            transform: scale3d(1.2, 1.2, 1) rotateX(-2deg) rotateY(2deg) translate3d(-4%, -2%, 0);
+          }
+        }
+      </style>
+
+      <div class="container" style="display: flex; flex-direction: column; justify-content: center; height: 100%; position: relative; z-index: 2;">
+        <div class="hero__content" style="margin-bottom: var(--space-10);">
+          <h1 class="hero__title animate-fade-in" id="hero-title" style="animation-delay: 0.1s;">
+            شركة المجرة<br><span>للصخر الزيتي والموارد الطبيعية</span>
+          </h1>
+          <p class="hero__subtitle animate-fade-in" style="animation-delay: 0.2s;">
+            نركز على الابتكار المستمر وتعزيز الإنتاجية والجودة والربحية في مشاريع الصخر الزيتي للوصول إلى الاكتفاء الذاتي من الطاقة.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- الصناديق الأربعة (الخدمات السريعة) -->
+    <section class="quick-services stats" aria-label="الروابط السريعة">
+      <div class="container">
+        <div class="quick-services-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: var(--space-4); margin-top: -80px; position: relative; z-index: 10;">
+          
+          <!-- Box 1: Vision -->
+          <a href="vision.html" class="quick-box animate-fade-in" style="background: var(--color-primary); color: white; padding: var(--space-6); border-radius: var(--radius-lg); text-align: center; box-shadow: var(--shadow-xl); transition: transform var(--transition-fast); text-decoration: none; animation-delay: 0.1s;">
+            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="margin-bottom: var(--space-3);"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="3"/></svg>
+            <h3 style="font-size: var(--text-lg); font-weight: bold;">رؤيتنا</h3>
+            <span class="service-card__desc visually-hidden">أن نكون شركة متكاملة ومتنوعة رائدة وطنياً وإقليمياً في مجال الصخر الزيتي وصولاً للاكتفاء الذاتي.</span>
+          </a>
+
+          <!-- Box 2: Mission -->
+          <a href="mission.html" class="quick-box animate-fade-in" style="background: var(--color-primary-light); color: white; padding: var(--space-6); border-radius: var(--radius-lg); text-align: center; box-shadow: var(--shadow-xl); transition: transform var(--transition-fast); text-decoration: none; animation-delay: 0.2s;">
+            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="margin-bottom: var(--space-3);"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+            <h3 style="font-size: var(--text-lg); font-weight: bold;">رسالتنا</h3>
+            <span class="service-card__desc visually-hidden">تطوير مشاريع تقطير الصخر الزيتي بجدوى تجارية عالية، لتحقيق عوائد مجزية للوطن والشركة.</span>
+          </a>
+
+          <!-- Box 3: Objectives -->
+          <a href="objectives.html" class="quick-box animate-fade-in" style="background: var(--color-secondary); color: white; padding: var(--space-6); border-radius: var(--radius-lg); text-align: center; box-shadow: var(--shadow-xl); transition: transform var(--transition-fast); text-decoration: none; animation-delay: 0.3s;">
+            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="margin-bottom: var(--space-3);"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+            <h3 style="font-size: var(--text-lg); font-weight: bold;">أهدافنا الرئيسية</h3>
+            <span class="service-card__desc visually-hidden">استغلال وتطوير خامات الصخر الزيتي وإنتاج 40 ألف برميل من النفط يومياً.</span>
+          </a>
+
+          <!-- Box 4: Technology -->
+          <a href="/projects.html#enefit" class="quick-box animate-fade-in" style="background: var(--color-secondary-dark); color: white; padding: var(--space-6); border-radius: var(--radius-lg); text-align: center; box-shadow: var(--shadow-xl); transition: transform var(--transition-fast); text-decoration: none; animation-delay: 0.4s;">
+            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="margin-bottom: var(--space-3);"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+            <h3 style="font-size: var(--text-lg); font-weight: bold;">تكنولوجيا Enefit</h3>
+            <span class="service-card__desc visually-hidden">تكنولوجيا متقدمة عالمياً ومثبتة وآمنة بيئياً لاستخراج النفط من الصخر الزيتي.</span>
+          </a>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- قسم الخدمات - Services Organism -->
+    <div id="services-container"></div>
+
+    <!-- قسم الأخبار - News Organism -->
+    <div id="news-container"></div>
+
+  </main>
+
+  <!-- ==============================================
+       التذييل (Footer Organism)
+       ============================================== -->
+  <div id="footer-container"></div>
+
+  <!-- ==============================================
+       Scripts - (استخدام النوع Module)
+       ============================================== -->
+  <script type="module" src="./assets/js/main.js"></script>
+
+  <!-- i18n: تبديل المحتوى الثابت للإنجليزية -->
+  <script>
+    (function() {
+      const isEn = (new URLSearchParams(window.location.search).get('lang') === 'en') || (localStorage.getItem('galaxy_lang') === 'en');
+      if (!isEn) return;
+
+      // Hero section
+      const heroTitle = document.getElementById('hero-title');
+      if (heroTitle) heroTitle.innerHTML = 'Galaxy<br><span>for Oil Shale & Natural Resources</span>';
+      
+      const heroSub = document.querySelector('.hero__subtitle');
+      if (heroSub) heroSub.textContent = 'We focus on constant innovation and enhancement of productivity, quality and profitability of oil shale business ventures to achieve energy self-sufficiency.';
+
+      // Quick boxes
+      const boxes = document.querySelectorAll('.quick-box h3');
+      const enLabels = ['Our Vision', 'Our Mission', 'Key Objectives', 'Enefit Technology'];
+      boxes.forEach((h3, i) => { if (enLabels[i]) h3.textContent = enLabels[i]; });
+    })();
+  </script>
+
+</body>
+</html>
